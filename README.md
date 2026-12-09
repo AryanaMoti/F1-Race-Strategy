@@ -73,7 +73,7 @@ You'll be asked for:
 |---|---|
 | Race year | `2024` |
 | Race name | `British Grand Prix` |
-| Driver abbreviation | `VER` |
+| Driver abbreviation | `NOR` |
 | Pit-stop time loss (seconds) | press Enter for the default of `22` |
 
 The first run for a race can take a minute while the data downloads.
